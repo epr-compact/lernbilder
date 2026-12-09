@@ -9,3 +9,4 @@ Durchreiche für Bilder des EPR compact Mitgliederbereichs (Memberspot): Kurs-, 
 ## Ordner
 
 - `testkurs/` – Bilder für den internen Testkurs „TEST – Learning Design (Entwurf, unsichtbar)“
+- `muster/` – Titelbilder und Grafiken der Grafik-Muster im Testkurs (Freigabe offen)
